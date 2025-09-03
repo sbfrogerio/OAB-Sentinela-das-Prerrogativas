@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OAB – Sentinela das Prerrogativas — Assistente + Aprofundamento</title>
+  <meta name="description" content="Use o assistente OAB – Sentinela das Prerrogativas. Relato → Norma → Protocolo na OAB/UF (prioridade OAB/AL), com relatório, minutas e e‑mail pronto. Ao final, conheça o aprofundamento em Legal Tech.">
+  <style>
+    :root { --bg:#0a192f; --bg2:#112240; --t:#ccd6f6; --s:#8892b0; --a:#64ffda; --btn:#0a192f; }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--t);line-height:1.6}
+    header{position:fixed;top:0;left:0;right:0;background:var(--bg2);display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem;z-index:1000;box-shadow:0 2px 4px rgba(0,0,0,.25)}
+    .logo{color:var(--a);font-weight:800}
+    nav ul{list-style:none;display:flex;gap:1.25rem}
+    nav a{color:var(--t);text-decoration:none}
+    nav a:hover{color:var(--a)}
+    .nav-toggle{display:none;color:var(--t);font-size:1.5rem;cursor:pointer}
+    section{max-width:1200px;margin:0 auto;padding:6rem 2rem}
+    .hero{min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(135deg,#0a192f 0%,#112240 55%,#0a192f 100%)}
+    .hero h1{font-size:2.35rem;margin-bottom:.6rem}
+    .hero p{color:var(--s);max-width:980px}
+    .btn{display:inline-block;background:var(--a);color:var(--btn);padding:.9rem 1.6rem;border-radius:8px;font-weight:700;text-decoration:none;transition:.25s}
+    .btn:hover{transform:translateY(-3px);filter:saturate(110%)}
+    .hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin-top:1rem}
+    .hero-ctas .btn{min-width:240px}
+    @media(max-width:640px){.hero-ctas{flex-direction:column}.hero-ctas .btn{width:100%;max-width:360px}}
+    .split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+    .card{background:var(--bg2);border-radius:10px;padding:1.2rem 1.3rem;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+    h2{color:var(--a);font-size:2rem;margin-bottom:.75rem}
+    .muted{color:var(--s)}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+    .pill{display:inline-block;border:1px solid var(--a);border-radius:999px;padding:.2rem .6rem;font-size:.8rem;margin:.15rem .35rem .35rem 0;opacity:.9}
+    details{background:var(--bg2);border-radius:10px;margin:1rem 0;padding:1rem 1.2rem;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+    summary{cursor:pointer;color:var(--a);font-weight:800}
+    pre{background:#0d203f;color:#e6f1ff;padding:1rem;border-radius:8px;overflow:auto}
+    .copy-btn{margin-top:.5rem}
+    .cta{background:linear-gradient(135deg,#0b2447 0%,#19376d 50%,#0b2447 100%);text-align:center;border-top:1px solid #0f2a52}
+    .cta .btn{min-width:220px}
+    .form{max-width:960px;margin:1rem auto 0}
+    .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+    .form-grid .full{grid-column:1 / -1}
+    label{display:block;margin-bottom:.3rem}
+    input,textarea{width:100%;background:#0d203f;border:1px solid #1f3a68;color:#e6f1ff;border-radius:8px;padding:.7rem .85rem}
+    textarea{min-height:120px;resize:vertical}
+    .floating-whatsapp{position:fixed;right:18px;bottom:18px;background:#25D366;color:#0a192f;padding:12px 16px;border-radius:999px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.35);z-index:1500}
+    .floating-whatsapp:hover{transform:translateY(-2px)}
+    footer{text-align:center;background:var(--bg2);padding:1rem;color:var(--s)}
+    .divider {height:1px;background:#0f2a52;margin:2rem 0}
+    .soft-intro {font-size:1.02rem;color:#a8b2d1;margin-top:.4rem}
+    @media(max-width:900px){.split{grid-template-columns:1fr}}
+    @media(max-width:768px){.nav-toggle{display:block}nav ul{position:absolute;right:0;top:60px;background:var(--bg2);padding:1rem;border-radius:8px;display:none;flex-direction:column}nav ul.active{display:flex}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Rogério Bezerra</div>
+    <div class="nav-toggle" onclick="document.getElementById('nav').classList.toggle('active')">☰</div>
+    <nav><ul id="nav">
+      <li><a href="#hero">Início</a></li>
+      <li><a href="#produto">Assistente</a></li>
+      <li><a href="#como">Como funciona</a></li>
+      <li><a href="#funcoes">Funções</a></li>
+      <li><a href="#relatorio">Relatório</a></li>
+      <li><a href="#exemplos">Exemplos</a></li>
+      <li><a href="#aprofundamento">Aprofundamento</a></li>
+      <li><a href="#agendar">Agendar</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul></nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <h1>OAB – Sentinela das Prerrogativas</h1>
+      <p>Assistente de IA para <strong>Relato → Norma → Protocolo</strong> (prioridade OAB/AL). Capta o relato/anexos, identifica a violação, fundamenta com fontes oficiais e entrega <em>relatório + minutas + e‑mail pronto</em>, com plano 0–2h / 24h / 48–72h.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Usar o Assistente agora</a>
+        <a class="btn" href="https://wa.me/5582987673811?text=Ol%C3%A1%2C%20preciso%20de%20ajuda%20com%20o%20Sentinela%20(tenho%20um%20caso%20real).%20Vim%20pelo%20site." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+      <p class="soft-intro">Dica: abra o assistente num caso real e veja a resposta completa. Se fizer sentido, ao final você encontrará uma opção de <strong>aprofundamento</strong> para padronizar e escalar a operação com IA.</p>
+    </section>
+
+    <section id="produto" class="split">
+      <div class="card">
+        <h2>O que o Assistente entrega</h2>
+        <ul style="margin-left:1rem">
+          <li>Classifica a conduta (entrevista reservada, SV 14, Lei 13.869 art. 20 etc.).</li>
+          <li>Fundamenta com artigo/inciso e link oficial (Planalto, CNJ, STF, CFOAB/OAB/UF).</li>
+          <li>Relatório completo: Fatos, Linha do Tempo, Provas, Plano 0–2h/24h/48–72h, Contatos, Minutas.</li>
+        </ul>
+        <div class="divider"></div>
+        <p class="muted">Boas práticas: independência institucional (não representa a OAB), sem aconselhamento individualizado, dados sensíveis tratados conforme solicitado e <strong>sempre com fonte oficial</strong>.</p>
+      </div>
+      <div class="card">
+        <h2>Experimente em 2 passos</h2>
+        <ol style="margin-left:1.2rem">
+          <li>Abra o assistente e cole seu relato (pode anexar PDF/imagem/áudio).</li>
+          <li>Escolha uma função (ex.: “Identificar Violação”) e siga os CTAs.</li>
+        </ol>
+        <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+          <a class="btn" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Abrir o Assistente</a>
+          <a class="btn" href="#funcoes">Ver Funções</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="como" class="card">
+      <h2>Como funciona (ponta a ponta)</h2>
+      <div class="grid-3" style="margin-top:.25rem">
+        <div class="card" style="padding:.9rem"><h3 style="color:var(--a)">Captação</h3><p class="muted">Relato + anexos → extração de local, órgão, datas, agentes e <strong>Linha do Tempo</strong>.</p></div>
+        <div class="card" style="padding:.9rem"><h3 style="color:var(--a)">Diagnóstico</h3><p class="muted">Fato → norma → artigo. Classificação por conduta e nível de urgência.</p></div>
+        <div class="card" style="padding:.9rem"><h3 style="color:var(--a)">Relatório & Ação</h3><p class="muted">Documento claro + minutas + e‑mail pronto + plano 0–2h/24h/48–72h.</p></div>
+      </div>
+      <details style="margin-top:1rem">
+        <summary>O que o Sentinela verifica “por baixo do capô”</summary>
+        <p class="muted" style="margin-top:.5rem">Completude do relato, coerência temporal, tipificação da conduta, urgência, prova & cadeia de custódia e transparência (explica “por que esta norma”, com fonte).</p>
+      </details>
+    </section>
+
+    <section id="funcoes">
+      <h2>Funções do Assistente (CTAs diretos)</h2>
+      <p class="muted">Escolha uma função e siga o fluxo. Você pode expandir quantas quiser.</p>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.5rem">
+        <a class="btn" href="#" onclick="document.querySelectorAll('#funcoes details').forEach(d=>d.open=true);return false;">Expandir todas</a>
+        <a class="btn" href="#" onclick="document.querySelectorAll('#funcoes details').forEach(d=>d.open=false);return false;">Recolher todas</a>
+      </div>
+      <details><summary>Identificar Violação</summary><p><strong>Resultado:</strong> hipóteses por tipo de conduta + artigos + urgência.</p><a class="btn" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Começar análise</a></details>
+      <details><summary>Relatório de Prerrogativas</summary><p><strong>Resultado:</strong> documento completo (sumário → anexos).</p><a class="btn" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Gerar Relatório</a></details>
+      <details><summary>Minutas Prontas</summary><p><strong>Resultado:</strong> ofício, representação OAB/UF e notícia‑crime (art. 20).</p><a class="btn" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Criar Minutas</a></details>
+      <details><summary>E‑mail Pronto OAB/AL</summary><p><strong>Resultado:</strong> e‑mail com campos prontos + fontes dos contatos.</p><a class="btn" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Montar E‑mail</a></details>
+      <details><summary>Plano 0–2h / 24h / 48–72h</summary><p><strong>Resultado:</strong> sequência de ação por prioridade.</p><a class="btn" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Gerar Plano</a></details>
+      <details><summary>Checklist de Provas</summary><p><strong>Resultado:</strong> evidências existentes e a produzir + instruções.</p><a class="btn" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Listar Provas</a></details>
+      <details><summary>Contatos Oficiais OAB/UF</summary><p><strong>Resultado:</strong> telefones/e‑mails/canais com link oficial.</p><a class="btn" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Buscar Contatos</a></details>
+      <details><summary>Modo Plantão</summary><p><strong>Resultado:</strong> respostas objetivas para violação em curso.</p><a class="btn" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Ativar Plantão</a></details>
+      <details><summary>Modo Auditoria</summary><p><strong>Resultado:</strong> reconstrução pós‑fato e relatório técnico.</p><a class="btn" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Ativar Auditoria</a></details>
+      <details><summary>Exportar & Compartilhar</summary><p><strong>Resultado:</strong> PDF e cópia para e‑mail, com checklist final.</p><a class="btn" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Exportar</a></details>
+    </section>
+
+    <section id="relatorio" class="card">
+      <h2>Estrutura do Relatório</h2>
+      <pre>1) Sumário Executivo
+2) Linha do Tempo (data/hora → ato → agente → evidência/anexo)
+3) Fatos Relevantes + Evidências (com referência a anexos)
+4) Hipóteses de Violação (fato → norma → artigo → fonte oficial)
+5) Base Legal (artigo → diploma → link)
+6) Provas (existentes / a produzir / observações de cadeia de custódia)
+7) Plano de Ação (0–2h | 24h | 48–72h | Seguinte)
+8) Contatos Oficiais (OAB/UF — prioridade OAB/AL — e canais nacionais)
+9) Minutas Sugeridas (ofício, representação, notícia‑crime art. 20)
+10) Notas & Riscos (disclaimer, sigilo, limites)</pre>
+      <button class="btn copy-btn" onclick="copyPrev(this)">Copiar Sumário</button>
+    </section>
+
+    <section id="exemplos" class="card">
+      <h2>Exemplos de uso (prontos para colar)</h2>
+      <details>
+        <summary>“Delegacia em Maceió/AL impediu entrevista reservada.”</summary>
+        <pre>Ação sugerida:
+1) Começar análise agora
+2) Gerar Relatório
+3) Criar Minutas
+4) Montar E‑mail oficial (OAB/AL)
+5) Plano 0–2h</pre>
+        <button class="btn copy-btn" onclick="copyPrev(this)">Copiar</button>
+        <a class="btn" style="margin-left:.5rem" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Abrir no Assistente</a>
+      </details>
+      <details>
+        <summary>“Serventia negou vista de autos já documentados.”</summary>
+        <pre>Ação sugerida:
+1) Identificar Violação (SV 14)
+2) Gerar Relatório
+3) Ofício + Representação OAB/AL
+4) Enviar E‑mail pronto
+5) Plano 24h</pre>
+        <button class="btn copy-btn" onclick="copyPrev(this)">Copiar</button>
+        <a class="btn" style="margin-left:.5rem" href="https://chatgpt.com/g/g-68b675d860dc8191824d3850b939c78e-oab-sentinela-das-prerrogativas?model=gpt-5-thinking" target="_blank" rel="noopener">Abrir no Assistente</a>
+      </details>
+    </section>
+
+    <section id="aprofundamento" class="cta">
+      <h2>Curtiu o resultado? Aprofunde para escalar com segurança</h2>
+      <p>Se o Sentinela ajudou no caso, posso te ensinar a <strong>operar IA com eficiência e segurança</strong>, <strong>padronizar entregas</strong> e <strong>criar novas ferramentas como esta</strong> para o seu escritório — do autônomo às equipes e sócios.</p>
+      <div class="card" style="margin-top:.8rem">
+        <h3 style="color:var(--a)">O que você leva no aprofundamento (Legal Tech)</h3>
+        <ul style="margin-left:1rem">
+          <li><strong>Governança & OAB:</strong> políticas, limites éticos, logs e revisão por pares.</li>
+          <li><strong>Produtividade com qualidade:</strong> templates, prompts oficiais e QA.</li>
+          <li><strong>Criação de ferramentas:</strong> <em>Criação de ferramentas de IA adaptadas aos seus fluxos de trabalho</em>, garantindo rastreabilidade e eficiência.</li>
+        </ul>
+        <div class="divider"></div>
+        <p class="muted">Formatos: Mentoria Individual (autônomos), Treinamento de Equipes (departamentos/bancas) e Programa Executivo (gestores/sócios).</p>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.6rem;justify-content:center">
+          <a class="btn" href="https://wa.me/5582987673811?text=Ol%C3%A1%2C%20quero%20o%20aprofundamento%20(IA%20jur%C3%ADdica%20%2B%20Sentinela).%20Vim%20pelo%20site." target="_blank" rel="noopener">Quero o aprofundamento</a>
+          <a class="btn" href="#agendar">Prefiro enviar meus dados</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="agendar" class="cta">
+      <h2>Envie seus dados ou fale comigo agora</h2>
+      <p>Eu retorno com a melhor trilha para seu perfil (autônomo, equipe ou direção).</p>
+      <div class="form card form">
+        <div class="form-grid">
+          <div><label for="nome">Nome*</label><input id="nome" type="text" placeholder="Seu nome completo" required></div>
+          <div><label for="email">E‑mail</label><input id="email" type="email" placeholder="voce@exemplo.com"></div>
+          <div><label for="tel">Telefone</label><input id="tel" type="tel" placeholder="(DD) 90000-0000"></div>
+          <div class="full"><label for="obj">Objetivo*</label><textarea id="obj" placeholder="Descreva brevemente (ex.: caso em andamento, treinamento de equipe, criação de novas ferramentas)" required></textarea></div>
+        </div>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin-top:.75rem">
+          <button class="btn" type="button" onclick="sendEmail()">Enviar por E‑mail</button>
+          <button class="btn" type="button" onclick="sendWhatsApp()">Enviar pelo WhatsApp</button>
+        </div>
+        <small class="muted" style="display:block;margin-top:.5rem">*Campos obrigatórios. Abriremos seu e‑mail/WhatsApp já com a mensagem preenchida.</small>
+      </div>
+      <small class="muted" style="display:block;margin-top:.75rem">Atendo por videochamada. Maceió/AL e demais praças — horário comercial (America/Maceio).</small>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p class="muted">Implante IA no Direito com segurança, governança e resultado prático.</p>
+      <div class="card" style="display:flex;gap:1rem;flex-direction:column">
+        <span>E‑mail: <a href="mailto:rogeriobezerra19249@gmail.com">rogeriobezerra19249@gmail.com</a></span>
+        <span>WhatsApp: <a href="https://wa.me/5582987673811" target="_blank" rel="noopener">(+55) 82 98767‑3811</a> | <a href="https://wa.me/5582981162313" target="_blank" rel="noopener">(+55) 82 98116‑2313</a></span>
+        <span>Instagram: <a href="https://instagram.com/rogeriosbf" target="_blank" rel="noopener">@rogeriosbf</a></span>
+        <span>Site: <a href="https://sbfrogerio.github.io/Rogerio-Bezerra/" target="_blank" rel="noopener">sbfrogerio.github.io/Rogerio-Bezerra</a></span>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 Rogério Bezerra. Todos os direitos reservados. | Sentinela + Aprofundamento</footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/5582987673811?text=Ol%C3%A1%2C%20vi%20o%20site%20do%20Sentinela%20e%20quero%20falar." target="_blank" rel="noopener">WhatsApp</a>
+
+  <script>
+    function copyPrev(btn){let n=btn.previousElementSibling;while(n&&n.tagName!=='PRE'){n=n.previousElementSibling}if(!n){alert('Bloco não encontrado.');return}navigator.clipboard.writeText(n.innerText).then(()=>{btn.innerText='Copiado!';setTimeout(()=>btn.innerText='Copiar',1400)})}
+    function getForm(){return{nome:(document.getElementById('nome')||{}).value?.trim()||'',email:(document.getElementById('email')||{}).value?.trim()||'',tel:(document.getElementById('tel')||{}).value?.trim()||'',obj:(document.getElementById('obj')||{}).value?.trim()||''}}
+    function ensure(){const{nome,obj}=getForm();if(!nome||!obj){alert('Por favor, preencha Nome e Objetivo.');return false}return true}
+    function sendEmail(){if(!ensure())return;const{nome,email,tel,obj}=getForm();const subject='IA Jurídica — Aprofundamento (Sentinela)';const body=`Nome: ${nome}\nE-mail: ${email}\nTelefone: ${tel}\nObjetivo: ${obj}\nFonte: Site`;location.href=`mailto:rogeriobezerra19249@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`}
+    function sendWhatsApp(){if(!ensure())return;const{nome,email,tel,obj}=getForm();const msg=`Olá, sou ${nome}. Quero o aprofundamento (IA jurídica + Sentinela).\nE-mail: ${email}\nTelefone: ${tel}\nObjetivo: ${obj}\n(Enviado pelo site)`;open('https://wa.me/5582987673811?text='+encodeURIComponent(msg),'_blank')}
+  </script>
+</body>
+</html>
